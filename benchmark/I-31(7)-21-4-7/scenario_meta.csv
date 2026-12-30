@@ -1,0 +1,8 @@
+﻿scenario,name,probability,cloud_factor
+1,sunny_moderate_wind,0.19999999999999998,0.95
+2,sunny_fresh_wind,0.11578947368421053,0.95
+3,cloudy_low_wind,0.13684210526315788,0.35
+4,sunny_fresh_wind,0.17894736842105263,1.0
+5,sunny_strong_wind,0.11578947368421053,0.95
+6,sunny_moderate_wind,0.17894736842105263,0.95
+7,overcast_calm,0.0736842105263158,0.2

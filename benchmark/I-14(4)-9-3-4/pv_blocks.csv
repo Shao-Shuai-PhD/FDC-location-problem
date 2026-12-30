@@ -1,0 +1,6 @@
+﻿pv_id,x_km,y_km,capacity_mw,price,type,host
+1,319.182,3613.741,230.0,5e-05,co_located,
+2,343.777,3598.17,120.0,5e-05,co_located,
+3,366.717,3631.647,500.0,5e-05,co_located,
+4,338.503,3596.828,275.0,5e-05,standalone,
+5,362.665,3564.9,430.0,5e-05,co_located,

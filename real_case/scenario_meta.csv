@@ -1,0 +1,17 @@
+﻿scenario,name,season,probability,cloud_factor,wind_type
+S01,sunny_moderate_wind,spring,0.095,0.95,moderate
+S02,cloudy_low_wind,spring,0.065,0.35,low
+S03,sunny_fresh_wind,spring,0.055,0.95,moderate_high
+S04,overcast_calm,spring,0.04,0.2,calm
+S05,sunny_moderate_breeze,summer,0.105,1.0,summer
+S06,cloudy_low_wind,summer,0.065,0.35,low
+S07,sunny_fresh_breeze,summer,0.055,1.0,moderate_high
+S08,typhoon_cutout_overcast,summer,0.045,0.25,cutout
+S09,sunny_fresh_wind,autumn,0.085,1.0,moderate_high
+S10,cloudy_low_wind,autumn,0.06,0.3,low
+S11,sunny_strong_wind,autumn,0.055,0.95,strong
+S12,overcast_calm,autumn,0.04,0.2,calm
+S13,sunny_moderate_wind,winter,0.085,0.95,moderate
+S14,cloudy_low_wind,winter,0.06,0.3,low
+S15,sunny_strong_wind,winter,0.055,0.95,strong
+S16,overcast_calm,winter,0.035,0.2,calm
